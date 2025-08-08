@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="images/logo.png" type="image/x-icon" />
+    <!-- Theme tittle --> 
+    <title></title>  
+    
+    <!-- Theme style CSS -->         
+    <link href="css/style.css" rel="stylesheet"> 
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
+<body>
+   
+     <!-- Header Area -->
+    <header class="main_header_area bg-white">   
+		<nav class="navbar navbar-expand-lg"> 
+			<div class="navbar-brand">
+				<a class="logo" href="index.html"><img src="images/logo.png" alt=""></a>   
+			</div>
+			<!-- Small Divice Menu-->
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar_supported"  aria-label="Toggle navigation"> 
+				<i class="fas fa-bars"></i>
+			</button>
+			<!-- Left Nav bar -->
+			<div class="collapse navbar-collapse navbar_supported"> 
+				<ul class="navbar-nav"> 
+					<li class="dropdown">
+						<a class="nav-link dropdown-toggle" href="index.html">Home</a>
+						<!-- <ul class="dropdown-menu home_drop">
+							<li>
+								<a href="index.html" class="active">
+									<i class="fab fa-soundcloud"></i>
+									<span>Home Cloud Agency <small>This website for cloud storage related</small></span>
+								</a> 
+							</li>  
+							<li> 
+								<a href="index-2.html">
+									<i class="fas fa-cogs"></i>
+									<span>Home SaaS, IT & Sofware<small>This website for IT software related</small></span>
+								</a> 
+							</li>    
+							<li> 
+								<a href="index-3.html">
+									<i class="fas fa-piggy-bank"></i>
+									<span>Home Capital & Business <small>This website for Capital, cash related</small></span>
+								</a> 
+							</li>    
+							<li> 
+								<a href="home/index.html">
+									<i class="fab fa-drupal"></i>
+									<span>SaaS Landing <small>This website for Capital, cash related</small></span>
+									<span class="new">New</span>
+								</a> 
+							</li>      
+							<li> 
+								<a href="home/index-2.html">
+									<i class="fab fa-autoprefixer"></i>
+									<span>App Landing <small>This website for Capital, cash related</small></span>
+									<span class="new">New</span>
+								</a> 
+							</li>    
+						</ul> -->
+					</li>           
+					<!-- <li><a href="feature.html">Feature</a></li>   
+					<li><a href="pricing.html">Pricing</a></li>       
+					<li class="dropdown">
+						<a class="nav-link dropdown-toggle" href="" role="button" data-toggle="dropdown">Pages</a>
+						<ul class="dropdown-menu"> 
+							<li><a href="partners.html">Partners</a></li>   	     
+							<li><a href="leadership.html">Leadership</a></li>   
+							<li class="dropdown">
+								<a class="nav-link dropdown-toggle" href="" role="button" data-toggle="dropdown">Blog</a>
+								<ul class="dropdown-menu">
+									<li><a href="blog.html">Blog</a></li>   	     
+									<li><a href="blog-single.html">Blog Single</a></li>   
+								</ul>
+							</li>  
+							<li class="dropdown">
+								<a class="nav-link dropdown-toggle" href="" role="button" data-toggle="dropdown">Cases</a>
+								<ul class="dropdown-menu">
+									<li><a href="case.html">Case</a></li>
+									<li><a href="case-2.html">Case v2</a></li> 
+									<li><a href="case-single.html">Case Single</a></li> 
+								</ul>
+							</li> 
+							<li><a href="faq.html">Faq</a></li>  
+							<li><a href="contact.html">Contact</a></li> 
+						</ul>
+					</li>   -->
+					<li><a href="about.html">About us</a></li>   
+					<li><a href="contact.html">Contact</a></li>      
+				</ul>    
+			</div> 
+			<!-- Right Nav bar --> 
+			<ul class="right_nav"> 
+				<li><a href="tel:+18887683855" class="theme_btn">+18887683855</a></li>
+			</ul>  
+		</nav>   
+    </header>
+    <!-- Header Area -->    
+    
+    <!-- Banner Area -->    
+    <section class="pages_banner b_angle bagle_2">
+    	<div class="container banner-bg-contact">
+    		<!-- <img src="images/banner-i-13.png" alt="" class="images_1"> -->
+    		<h2>Contact</h2>
+			<p>We're here to help!</p>
+    		<!-- <img src="images/banner-i-10.png" alt="" class="images_2"> -->
+    	</div> 
+    </section>
+    <!-- Banner Area -->     
+    
+    <!-- Got a Problem --> 
+    <section class="got_problem contact_p">
+    	<div class="container"> 
+    		<div class="row justify-content-center">
+    			<div class="col-lg-11 problem_from">
+    				<h2>Get in Touch</h2>
+    				<p class="text-center mx-auto">Before we put our thinking caps on, tell us a few things about yourself</p>
+    				<form class="solve_from row" action="php/contact.php" method="post" id="phpcontactform" novalidate="novalidate">  
+						<div class="form-group col-md-6">   
+							<input type="text" class="form-control" id="name" name="name" placeholder="Name *"> 
+						</div> 
+						<div class="form-group col-md-6">
+							<input type="email" class="form-control" id="email" name="email"  placeholder="Email *">
+						</div>    
+						<div class="form-group col-12">
+							<textarea class="form-control" id="message" name="message" placeholder="Message *"></textarea>
+						</div>
+						<div class="form-group col-12">
+							<button class="theme_btn" id="js-contact-btn" type="submit">Send Message</button>   
+							<div id="js-contact-result" data-success-msg="Form submitted successfully." data-error-msg="Messages Successfully"></div>
+						</div>     
+					</form> 
+    			</div>
+    		</div>
+    		
+    		<div class="row contact_info"> 
+    			<div class="col-xl-3 col-md-6">
+    				<div class="info">
+    					<div class="icons">
+    						<i class="flaticon-paper-plane"></i>
+    					</div>
+    					<!-- <h4>Email address</h4> -->
+    					<!-- <a href="#">help@yoursite.com</a>/ -->
+    					<!-- <a href="#">hrlp24@rstu.com</a> -->
+    				</div>
+    			</div>
+    			<div class="col-xl-3 col-md-6">
+    				<div class="info">
+    					<div class="icons icons_2">
+    						<i class="flaticon-route"></i>
+    					</div>
+    					<h4>Office Contact</h4>
+    					<p>+18887683855</p>
+    				</div>
+    			</div> 
+    			<div class="col-lg-6 quick_call">
+					<h3>Quick calls?</h3>
+   					<a href="#" class="name">Associate</a>
+   					<p>Want to get hired or want to hire us? Type away below.Schedule a short introductory call </p>
+   					<a href="tel:+18887683855" class="theme_btn">Contact +18887683855</a>
+    			</div>
+    		</div>
+    	</div>
+    </section>
+    <!-- Got a Problem -->    
+      
+  <!-- ========================= CTA Banner Section START ========================= -->
+<section class="cta-banner">
+    <!-- Background Image -->
+    <img src="images/printer-setup-2.webp" alt="Technicians assisting with printer setup" class="cta-bg-image">
+
+    <!-- Semi-Transparent Overlay -->
+    <div class="cta-overlay"></div>
+
+    <!-- Content -->
+    <div class="container cta-content">
+        <div class="row">
+            <div class="col-lg-8">
+                <h2 class="wow fadeInUp">Ready for Flawless Printing <br>Setup & Support?</h2>
+                <p class="wow fadeInUp" data-wow-delay="0.2s">
+                    From setting up your printer to installing drivers and providing ongoing help, we make printing easy for your business. Call our team today and get started.
+                </p>
+                <a href="tel:+18887683855" class="theme_btn cta-button wow fadeInUp" data-wow-delay="0.4s" ><svg id="Layer_3" height="20" viewBox="0 0 32 32" width="20" xmlns="http://www.w3.org/2000/svg" data-name="Layer 3" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs"><g width="100%" height="100%" transform="matrix(1,0,0,1,0,0)"><path d="m29.393 23.36c-.874-.733-6-3.979-6.852-3.83-.4.071-.706.412-1.525 1.389a11.687 11.687 0 0 1 -1.244 1.347 10.757 10.757 0 0 1 -2.374-.88 14.7 14.7 0 0 1 -6.784-6.786 10.757 10.757 0 0 1 -.88-2.374 11.687 11.687 0 0 1 1.347-1.244c.976-.819 1.318-1.123 1.389-1.525.149-.854-3.1-5.978-3.83-6.852-.306-.362-.584-.605-.94-.605-1.032 0-5.7 5.772-5.7 6.52 0 .061.1 6.07 7.689 13.791 7.721 7.589 13.73 7.689 13.791 7.689.748 0 6.52-4.668 6.52-5.7 0-.356-.243-.634-.607-.94z" fill="#2C4FB2" fill-opacity="1" data-original-color="#000000ff" stroke="none" stroke-opacity="1"/><path d="m23 15h2a8.009 8.009 0 0 0 -8-8v2a6.006 6.006 0 0 1 6 6z" fill="#2C4FB2" fill-opacity="1" data-original-color="#000000ff" stroke="none" stroke-opacity="1"/><path d="m28 15h2a13.015 13.015 0 0 0 -13-13v2a11.013 11.013 0 0 1 11 11z" fill="#000000" fill-opacity="1" data-original-color="#000000ff" stroke="none" stroke-opacity="1"/></g></svg>Call Us Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ========================= CTA Banner Section END ========================= -->
+	
+    <!-- Footer Area -->  
+    <footer class="footer_area">   
+       <div class="container"> 
+			<div class="footer_inner row justify-content-between">   
+				<div class="col-lg-3 col-sm-4 footer_logo wow fadeIn d-flex justify-content-center align-items-center"> 
+					<a href="index.html"><img src="images/logo.png" alt=""></a>  
+					
+					 <!-- <ul class="footer_social"> 
+						<li><a href="#" class="active"><i class="fab fa-facebook-f"></i></a></li>
+						<li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+						<li><a href="#"><i class="fab fa-dribbble"></i></a></li>
+						<li><a href="#"><i class="fab fa-twitter"></i></a></li>  
+					</ul> -->
+					<!-- <div class="app_btn">
+						<a href="#"><img src="images/app-btn.png" alt=""></a>
+						<a href="#"><img src="images/app-btn-2.png" alt=""></a>
+					</div> -->
+				</div>
+				<div class="footer_widget col-lg-4 col-sm-6 wow fadeIn" data-wow-delay="0.2s">
+					<h4>Quick Links</h4>
+					<ul class="footer_nav">   
+						<li><a href="/">Home</a></li>          
+						<li><a href="about.html">About us</a></li>          
+						<li><a href="contact.html">Contact us</a></li>     
+						<!-- <li><a href="privacy.html">Privacy Policy</a></li>     
+						<li><a href="disclaimer.html">Disclaimer</a></li>     
+						<li><a href="t&c.html">Terms of use</a></li>     
+						<li><a href="Refund.html">Refund & Cancellation Policy</a></li>   -->
+					</ul>
+				</div>  
+				<!-- <div class="footer_widget col-lg-3 col-sm-6 wow fadeIn" data-wow-delay="0.6s">
+					<h4>Solution</h4>
+					<ul class="footer_nav">   
+						<li><a href="#">SEO Strategy</a></li>     
+						<li><a href="#">Content Strategy</a></li>     
+						<li><a href="#">PPC Management</a></li>     
+						<li><a href="#">Link Building Services</a></li>     
+						<li><a href="#">Social media markering</a></li>     
+						<li><a href="#">Email marketing</a></li>     
+						<li><a href="#">Cloud Strategy</a></li>  
+					</ul>
+				</div>  -->
+				<div class="footer_widget col-lg-4 fw_2 col-sm-6 wow fadeIn" data-wow-delay="0.9s">
+					<h4>Policy Pages</h4> 
+					<ul class="footer_nav">   
+						<!-- <li>xyz@gmail.com</li>      -->
+						<li><a href="privacy.html">Privacy Policy</a></li>     
+						<li><a href="disclaimer.html">Disclaimer</a></li>     
+						<li><a href="t&c.html">Terms of use</a></li>     
+						<li><a href="Refund.html">Refund & Cancellation Policy</a></li>            
+						<!-- <li><a href="#">Pricing</a></li>          
+						<li><a href="#">Helpdesk</a></li>          
+						<li><a href="#">help</a></li>          
+						<li><a href="#">Faq</a></li>          
+						<li><a href="#">Linkedin</a></li>          
+						<li><a href="blog.html">Blog</a></li>           -->
+					</ul>
+				</div>          
+			</div>  
+			<!-- <div class="copy_right">
+				<div class="row"> 
+					<div class="col-md-6  wow slideInRight">
+						<ul class="c_nav"> 
+							<li><a href="#">Privacy Policy</a></li>
+							<li><a href="#">Customer Support </a></li>
+							<li><a href="#">Careers</a></li>
+						</ul>
+					</div>   
+					<div class="col-md-6 order-md-first  wow slideInLeft">
+						<p>Copyrights 2019 <a href="#">Themazine</a></p>
+					</div> 
+				</div>
+			</div>  -->
+       </div> 
+    </footer>
+    <!-- End Footer Area --> 
+
+
+    <!-- call button -->
+     <div class="call-btn">
+      <a href="tel:+18887683855" class="text-light fs-4 text-decoration-none">
+        <i class="fa fa-phone-alt"></i>
+      </a>
+    </div>
+    
+    <!-- Scroll Top Button -->
+    <button class="scroll-top">
+        <i class="fas fa-angle-up"></i>
+    </button>
+
+    <!-- Preloader -->  
+	<div class="preloader"><img src="images/preloder.png" alt=""></div>
+    
+    <!-- jQuery v3.3.1 -->
+    <script src="js/jquery-3.3.1.min.js"></script>    
+    <!-- Bootstrap v4.0.0 -->
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>  
+    <!-- Extra Plugin -->
+    <script src="vendors/animate-css/wow.min.js"></script>     
+    <script src="vendors/magnify-popup/jquery.magnific-popup.min.js"></script>      
+    
+    <!-- Theme js / Custom js -->
+    <script src="js/theme.js"></script> 
+</body>
+</html> 
