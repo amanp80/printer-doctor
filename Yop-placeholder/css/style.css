@@ -695,9 +695,25 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
   padding-top: 20px;
   padding-bottom: 20px;
 }
+
 .banner_area .theme_btn {
   /* min-width: 232px; */
   margin-top: 28px;
+}
+@media  screen and (max-width: 798px) {
+  .banner_area p {
+  
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+}
+@media  screen and (max-width: 498px) {
+  .banner_area p {
+  
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+  
 }
 .banner_area .banner_i {
   position: relative;
@@ -3862,6 +3878,7 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
     display: flex;
     align-items: center;
   }
+ 
   .main_header_area .navbar .navbar-toggler {
     font-size: 25px;
     color: #181818;
@@ -4128,7 +4145,9 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
   .footer_area .copy_right .c_nav, .footer_area .copy_right p {
     text-align: center;
   }
-
+  .main_header_area .navbar .navbar-brand .logo img {
+    width: 125px;
+  }
   .platform_facilitates h2 {
     font-size: 25px;
     line-height: 30px;
@@ -4299,18 +4318,20 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
   }
 
   .banner_area {
-    padding-top: 200px;
+    padding-top: 150px;
   }
   .banner_area h2 {
     font-size: 25px;
     line-height: 30px;
+    font-weight:600;
   }
   .banner_area p {
     font-size: 16px;
   }
 
   .platform_facilitates h2 {
-    font-size: 20px;
+    font-size: 25px;
+    font-weight:bold;
   }
 
   .testimonial_area .testimonial_s h2 {
@@ -4479,7 +4500,23 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
     font-size: 28px; /* Increased from 24px */
     text-decoration: none;
 }
-
+@media screen and (max-width: 787px) {
+    header .theme_btn{
+      display: none !important;
+    }
+   
+  
+}
+@media screen and (max-width: 492px) {
+    .call-btn {
+      bottom: 30px;
+    right: 15px;
+    width: 58px;
+    height: 60px;
+    }
+   
+  
+}
 /* The more efficient animation using transform and opacity */
 @keyframes ripple-animation {
     0% {
@@ -4521,7 +4558,14 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
     margin-bottom: 1.5rem;
     border-radius: 2px;
 }
+.platform_facilitates h2{
+  font-size: 2.8rem; /* Adjusted to fit your site's style */
+    font-weight: 700;
+    line-height: 1.2;
+ 
+    color: #212529;
 
+}
 /* Muted paragraph text */
 .install-section .text-muted {
     color: #6c757d;
@@ -4589,15 +4633,40 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
 
 /* Responsive adjustments for the new section */
 @media (max-width: 991px) {
-    .install-section .display-5 {
+    /* .install-section .display-5 {
         font-size: 2.2rem;
-    }
+    } */
+     .banner_area h1{
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom:10px;
+     }
     .install-section .mb-5 {
         margin-bottom: 3rem !important;
     }
     .install-section .mb-lg-0 {
         margin-bottom: 3rem !important; /* Stack columns with space on mobile */
     }
+}
+@media screen and (max-width:498px) {
+  .install-section{
+    padding:20px 0;
+  }
+ .install-section_content
+{
+  padding:20px 25px;
+}    
+  .install-section_content p{
+    font-size: 14px;
+  }
+  .install-section .list-unstyled li{
+    font-size: .9rem;
+ display: block;
+  color: #343a40;
+  }
+  .install-section .mb-2{
+    margin-bottom: 0px;
+  }
 }
 
 /* PRINTER SETUP AND ASSISTANCE CSS STYLING FOR HOME PAGE  */
@@ -4747,10 +4816,12 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
     }
     .cta-banner h2 {
         font-size: 2.2rem;
+        text-align: start;
     }
     .cta-banner p {
         margin-left: auto;
         margin-right: auto;
+        text-align: start;
     }
 }
 
@@ -4840,12 +4911,18 @@ body a:focus, body a:hover, body .btn:focus, body .btn:hover, body button:focus,
     text-align: center;
     margin-bottom: 50px;
 }
-
-.testimonial-section-bs .section-header h2 {
+.how-it-works-section h2{
     font-size: 2.8rem;
-    font-weight: 700;
-    color: #212529;
+      font-weight: 700;
+      color: #212529;
+  
+
 }
+.testimonial-section-bs .section-header h2 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #212529;
+  }
 
 /* This is the card itself */
 .testimonial-card-bs {
